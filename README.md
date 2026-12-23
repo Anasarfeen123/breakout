@@ -1,8 +1,14 @@
+<div align="center">
+
 # Breakout
 
 A fullscreen take on the arcade classic, made with Python and Pygame. Clear 96 bricks, catch the power-ups and keep the ball alive.
 
+[![Play the browser version](https://img.shields.io/badge/Play%20the%20browser%20version-a84b00?style=for-the-badge)](https://anasarfeen123.github.io/arcade/)
+
 ![Breakout in play](sc1.png)
+
+</div>
 
 ## Run it
 
